@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" type="image/png" href="icon.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="landing.css" />
+    <title>Log in — Bankist</title>
+  </head>
+  <body class="landing auth-page">
+    <nav class="marketing-nav">
+      <a href="index.html" class="marketing-nav__brand">
+        <img src="logo.png" alt="Bankist logo" />
+        BANKIST
+      </a>
+      <ul class="marketing-nav__links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#operations">Operations</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+      </ul>
+      <div class="marketing-nav__ctas">
+        <a href="signup.html" class="btn btn--primary">Open account</a>
+      </div>
+    </nav>
+
+    <main class="auth-main">
+      <div class="auth-card">
+        <h1>Welcome back</h1>
+        <p class="sub">
+          Log in with your username and PIN to open your account.
+        </p>
+
+        <p class="demo-label">Try a demo account</p>
+        <div class="demo-hints">
+          <button
+            type="button"
+            class="demo-chip"
+            data-user="js"
+            data-pin="1111"
+          >
+            <span class="name">Jonas Schmedtmann</span>
+            <span class="creds">js · 1111</span>
+          </button>
+          <button
+            type="button"
+            class="demo-chip"
+            data-user="jd"
+            data-pin="2222"
+          >
+            <span class="name">Jessica Davis</span>
+            <span class="creds">jd · 2222</span>
+          </button>
+        </div>
+
+        <div class="auth-error"></div>
+
+        <form class="auth-form" novalidate>
+          <div class="auth-field">
+            <label for="loginUser">Username</label>
+            <input
+              type="text"
+              id="loginUser"
+              autocomplete="username"
+              required
+            />
+          </div>
+          <div class="auth-field">
+            <label for="loginPin">PIN</label>
+            <input
+              type="password"
+              id="loginPin"
+              inputmode="numeric"
+              maxlength="4"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn--primary auth-submit">
+            Log in &rarr;
+          </button>
+        </form>
+
+        <p class="auth-switch">
+          New here? <a href="signup.html">Open an account</a>
+        </p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 CJ Hive. All rights reserved.</p>
+    </footer>
+
+    <script src="accounts-data.js"></script>
+    <script src="login.js"></script>
+  </body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" type="image/png" href="icon.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="landing.css" />
+    <title>Open an account — Bankist</title>
+  </head>
+  <body class="landing auth-page">
+    <nav class="marketing-nav">
+      <a href="index.html" class="marketing-nav__brand">
+        <img src="logo.png" alt="Bankist logo" />
+        BANKIST
+      </a>
+      <ul class="marketing-nav__links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#operations">Operations</a></li>
+        <li><a href="index.html#testimonials">Testimonials</a></li>
+      </ul>
+      <div class="marketing-nav__ctas">
+        <a href="login.html" class="btn btn--ghost">Log in</a>
+      </div>
+    </nav>
+
+    <main class="auth-main">
+      <div class="auth-card">
+        <div class="auth-form-panel">
+          <h1>Open an account</h1>
+          <p class="sub">Takes about ten seconds. No paperwork, we promise.</p>
+
+          <div class="auth-error"></div>
+
+          <form class="auth-form" novalidate>
+            <div class="auth-field">
+              <label for="signupName">Full name</label>
+              <input
+                type="text"
+                id="signupName"
+                autocomplete="name"
+                placeholder="Jane Doe"
+                required
+              />
+            </div>
+            <div class="auth-field">
+              <label for="signupPin">Choose a 4-digit PIN</label>
+              <input
+                type="password"
+                id="signupPin"
+                inputmode="numeric"
+                maxlength="4"
+                autocomplete="new-password"
+                required
+              />
+            </div>
+            <div class="auth-field">
+              <label for="signupPinConfirm">Confirm PIN</label>
+              <input
+                type="password"
+                id="signupPinConfirm"
+                inputmode="numeric"
+                maxlength="4"
+                autocomplete="new-password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn--primary auth-submit">
+              Create account &rarr;
+            </button>
+          </form>
+
+          <p class="auth-switch">
+            Already have an account? <a href="login.html">Log in</a>
+          </p>
+        </div>
+
+        <div class="success-panel">
+          <div class="success-badge">
+            <svg
+              viewBox="0 0 24 24"
+              width="28"
+              height="28"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h1>Account created</h1>
+          <p class="sub">Your username is ready — keep it somewhere safe.</p>
+          <span class="success-username" id="successUsername">--</span>
+          <button
+            type="button"
+            class="btn btn--primary auth-submit"
+            id="goToAccountBtn"
+          >
+            Go to my account &rarr;
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 CJ Hive. All rights reserved.</p>
+    </footer>
+
+    <script src="accounts-data.js"></script>
+    <script src="signup.js"></script>
+  </body>
+</html>
