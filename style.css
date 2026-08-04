@@ -282,3 +282,125 @@ h2 {
 .timer {
   font-weight: 600;
 }
+
+@media (max-width: 900px) {
+  body {
+    padding: 1.5rem;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0 1rem;
+    text-align: center;
+  }
+
+  .welcome {
+    width: 100%;
+    order: 1;
+  }
+
+  .logo {
+    height: 9rem;
+    order: 0;
+  }
+
+  .login {
+    order: 2;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .login__input {
+    margin-right: 0;
+  }
+
+  .app {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto auto;
+    max-width: 60rem;
+    margin: 3rem auto;
+  }
+
+  .balance {
+    grid-column: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .balance__value {
+    font-size: 3.6rem;
+  }
+
+  .movements {
+    grid-row: auto;
+    max-height: 40rem;
+  }
+
+  .summary {
+    grid-row: auto;
+    flex-wrap: wrap;
+    row-gap: 1rem;
+  }
+
+  .operation {
+    padding: 2.5rem 3rem;
+  }
+}
+
+@media (max-width: 560px) {
+  html {
+    font-size: 56%;
+  }
+
+  .login__input {
+    width: 9.5rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .movements__row {
+    padding: 1.6rem 2rem;
+  }
+
+  .movements__type {
+    margin-right: 1rem;
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .form__input--to,
+  .form__input--user,
+  .form__input--loan-amount {
+    order: 1;
+  }
+
+  .form__label:nth-of-type(1) {
+    order: 2;
+  }
+
+  .form__input--amount,
+  .form__input--pin {
+    order: 3;
+  }
+
+  .form__label:nth-of-type(2) {
+    order: 4;
+  }
+
+  .form__btn--transfer,
+  .form__btn--close {
+    order: 5;
+  }
+
+  .form__btn--loan {
+    order: 3;
+  }
+}

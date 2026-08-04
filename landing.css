@@ -1134,3 +1134,70 @@ body {
     padding: 5rem 3rem;
   }
 }
+
+@media (max-width: 640px) {
+  .marketing-nav {
+    padding: 1.2rem 1.6rem;
+    flex-wrap: wrap;
+    row-gap: 1rem;
+  }
+
+  .marketing-nav__brand {
+    font-size: 1.6rem;
+  }
+
+  .marketing-nav__brand img {
+    height: 3rem;
+  }
+
+  .marketing-nav__ctas {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .section,
+  .section--tight {
+    padding: 5rem 1.6rem;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .hero p {
+    font-size: 1.6rem;
+  }
+
+  .hero__ctas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mockup {
+    width: 100%;
+    padding: 2.4rem 2rem;
+  }
+
+  .op-panel {
+    flex-direction: column;
+    padding: 2.6rem;
+    gap: 1.6rem;
+  }
+
+  .testi-slide h4 {
+    font-size: 1.8rem;
+  }
+
+  .cta {
+    margin: 0 1.5rem 4rem;
+    padding: 4rem 2.4rem;
+  }
+
+  .cta h2 {
+    font-size: 2.4rem;
+  }
+
+  .auth-card {
+    padding: 3rem 2.2rem;
+  }
+}
